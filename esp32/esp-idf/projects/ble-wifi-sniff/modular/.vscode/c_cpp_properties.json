@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "ESP-IDF",
+      // 点这里指给 C/C++ 扩展，看它用哪个 compile_commands.json
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+      // 如果也想手动列 include 路径，可加在下面：
+      "includePath": [
+        "${workspaceFolder}/main",
+        "${workspaceFolder}/components/**"
+      ],
+      "defines": [],
+      "intelliSenseMode": "gcc-x64",
+      "cStandard": "c11",
+      "cppStandard": "c++17"
+    }
+  ]
+}

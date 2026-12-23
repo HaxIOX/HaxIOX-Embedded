@@ -1,0 +1,7 @@
+﻿# ESP-IDF build artifacts
+build/
+build_*/
+managed_components/
+sdkconfig.old
+*.log
+__pycache__/

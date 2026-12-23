@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake:*)",
+      "Bash(cmake --build:*)",
+      "Bash(idf.py build:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

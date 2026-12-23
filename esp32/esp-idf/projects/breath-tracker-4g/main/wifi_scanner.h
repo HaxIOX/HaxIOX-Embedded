@@ -1,0 +1,9 @@
+#pragma once
+#include "esp_wifi.h"
+#include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include <string.h>
+#include <stdlib.h>
+void start_wifi_scan();
+void wifi_service_init(void);

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(idf.py build:*)",
+      "Bash(C:UsersVIBTEKespv5.4.2esp-idfexport.bat)"
+    ]
+  }
+}

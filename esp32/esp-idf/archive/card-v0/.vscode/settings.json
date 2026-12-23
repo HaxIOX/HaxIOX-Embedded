@@ -1,0 +1,15 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\VIBTEK\\esp\\v5.4\\esp-idf",
+  "idf.toolsPathWin": "c:\\Users\\VIBTEK\\.espressif",
+  "idf.pythonInstallPath": "c:\\Users\\VIBTEK\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.associations": {
+    "*.vue": "vue",
+    "*.wpy": "vue",
+    "*.wxml": "html",
+    "*.wxss": "css",
+    "param.h": "c"
+  },
+  "idf.flashType": "UART",
+  "idf.portWin": "COM4"
+}

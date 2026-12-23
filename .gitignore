@@ -1,0 +1,29 @@
+﻿# Build & IDE caches
+build/
+build_*/
+.pio/
+__pycache__/
+sdkconfig.old
+*.log
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.lnp
+*.dep
+*.elf
+*.bin
+*.a
+*.so
+
+# Third-party large packs & downloaded components (rebuildable)
+esp32/esp-idf/实战派/
+esp32/esp-idf/demos/display/lvgl/components/
+stm32/Template/Drivers/
+managed_components/
+
+# OS junk
+.DS_Store
+Thumbs.db

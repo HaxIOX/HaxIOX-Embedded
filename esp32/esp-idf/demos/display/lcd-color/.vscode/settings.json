@@ -1,0 +1,20 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.portWin": "COM9",
+  "idf.flashType": "UART",
+  "files.associations": {
+    "*.vue": "vue",
+    "*.wpy": "vue",
+    "*.wxml": "html",
+    "*.wxss": "css",
+    "esp_lcd_panel_vendor.h": "c",
+    "esp_lcd_panel_ops.h": "c",
+    "esp_lcd_panel_io.h": "c",
+    "esp_lcd_types.h": "c",
+    "mipi_dsi_types.h": "c",
+    "spi_master.h": "c",
+    "spi_common.h": "c",
+    "esp_intr_types.h": "c",
+    "spi_types.h": "c"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\VIBTEK\\esp\\v5.4\\esp-idf",
+  "idf.pythonInstallPath": "C:\\Users\\VIBTEK\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.portWin": "COM22",
+  "idf.toolsPathWin": "C:\\Users\\VIBTEK\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c3"
+  },
+  "files.associations": {
+    "*.vue": "vue",
+    "*.wpy": "vue",
+    "*.wxml": "html",
+    "*.wxss": "css",
+    "esp_wifi.h": "c",
+    "esp_event.h": "c"
+  },
+  "idf.flashType": "UART"
+}

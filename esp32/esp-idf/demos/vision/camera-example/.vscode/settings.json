@@ -1,0 +1,22 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "files.associations": {
+    "*.vue": "vue",
+    "*.wpy": "vue",
+    "*.wxml": "html",
+    "*.wxss": "css",
+    "esp_heap_caps.h": "c",
+    "esp_lcd_panel_ops.h": "c"
+  },
+  "idf.espIdfPathWin": "C:\\Users\\VIBTEK\\esp\\v5.4\\esp-idf",
+  "idf.toolsPathWin": "c:\\Users\\VIBTEK\\.espressif",
+  "idf.pythonInstallPath": "c:\\Users\\VIBTEK\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-bridge.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.portWin": "COM3",
+  "idf.flashType": "UART"
+}
